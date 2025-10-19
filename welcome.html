@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome Hub — Web Research Project</title>
+  <meta name="description" content="Landing hub linking HTML-only and CSS-styled versions, plus Arabic page.">
+  <style>
+    :root{--bg:#0b1020;--card:#0f172a;--text:#e5e7eb;--muted:#9ca3af;--link:#93c5fd;--border:#1f2937}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,Segoe UI,Roboto,Arial}
+    main{max-width:900px;margin:0 auto;padding:2rem 1rem}
+    header{padding:2rem 1rem;border-bottom:1px solid var(--border);background:linear-gradient(180deg,rgba(56,189,248,.08),rgba(52,211,153,.08))}
+    h1{margin:0 0 .25rem}
+    p{margin:.25rem 0}
+    .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1.5rem}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1rem}
+    a.button{display:inline-block;margin-top:.75rem;background:#1e293b;color:#e5e7eb;text-decoration:none;padding:.6rem .9rem;border-radius:8px}
+    a.button:hover,a.button:focus{background:#0f172a;outline:2px solid var(--link);outline-offset:2px}
+    nav ul{list-style:none;display:flex;gap:.5rem;padding:0;margin:0}
+    nav a{color:var(--link);text-decoration:none}
+    footer{color:var(--muted);max-width:900px;margin:2rem auto;padding:1rem}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome</h1>
+    <p>Choose the version you want to view.</p>
+    <nav aria-label="Quick links">
+      <ul>
+        <li><a href="no-css/index.html">Project 1 — HTML-Only Version</a></li>
+        <li><a href="css/index.html">Project 2 — CSS-Styled Version</a></li>
+        <li><a href="ar/arabic-article.html" hreflang="ar">صفحة عربية</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="grid" aria-labelledby="projects">
+      <h2 id="projects" style="position:absolute;left:-9999px">Projects</h2>
+      <div class="card">
+        <h3>Project 1 — HTML-Only</h3>
+        <p>Original semantic HTML pages without external styles.</p>
+        <a class="button" href="no-css/index.html" aria-describedby="p1desc">Open HTML-only</a>
+        <p id="p1desc">Preserved for baseline comparison.</p>
+      </div>
+      <div class="card">
+        <h3>Project 2 — CSS-Styled</h3>
+        <p>Same content with a clean, accessible stylesheet.</p>
+        <a class="button" href="css/index.html" aria-describedby="p2desc">Open CSS version</a>
+        <p id="p2desc">Uses a single external stylesheet.</p>
+      </div>
+      <div class="card">
+        <h3>Arabic Article</h3>
+        <p>New article in Arabic with RTL layout.</p>
+        <a class="button" href="ar/arabic-article.html" hreflang="ar">افتح المقالة</a>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="disclosure">
+      <h2 id="disclosure">AI Use Disclosure</h2>
+      <p>This site’s content was assisted by AI tools. All facts were verified with reliable sources; attribution is included on the References page.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last updated: October 19, 2025</p>
+    <p>&copy; 2025 Web Research Project</p>
+  </footer>
+</body>
+</html>
